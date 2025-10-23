@@ -1,0 +1,40 @@
+.img-card-fit {
+    object-fit: cover;
+    width: 100%;
+    height: auto;
+}
+
+.img-cont {
+    height: 200px;
+    overflow: hidden;
+    background-color: beige;
+}
+
+.card-content{
+    height: 150px;
+    overflow: auto;
+}
+
+main {
+    min-height: calc(100vh - 100px);
+  }
+
+.checked{
+    color: orange;
+}
+
+.offcanvas-top{
+    height: fit-content;
+}
+
+/* ==============================
+   Contenedor de info extra debajo de la peli
+============================== */
+.infoExtra {
+  transition: all 0.3s ease;
+  border-radius: 8px;
+  padding: 20px;
+  margin-bottom: 15px; /* espacio con la siguiente película */
+  background-color: #343a40;
+  color: #fff;
+}
